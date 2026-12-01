@@ -1,0 +1,6 @@
+# id duration_ms deps
+parse 120 -
+lex 80 parse
+codegen 100 parse
+link 50 codegen,lex
+test 30 link

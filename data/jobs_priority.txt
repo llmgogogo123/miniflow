@@ -1,0 +1,3 @@
+long 300 -
+short 10 -
+mid 100 -
